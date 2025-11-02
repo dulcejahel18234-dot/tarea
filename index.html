@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TODO App</title>
+    <link rel="stylesheet" href="main.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Mi Lista de Tareas</h1>
+        <div class="mode-switcher">
+          <button id="light-mode" title="Modo claro">🌞</button>
+          <button id="dark-mode" title="Modo oscuro">🌙</button>
+          <button id="neon-mode" title="Modo neón">🚥</button>
+          <button id="spiderman-mode" title="Modo Spiderman">🕷️</button>
+        </div>
+      </header>
+      <main>
+        <form id="todo-form">
+          <input
+            type="text"
+            id="todo-input"
+            placeholder="Agregar nueva tarea..."
+            autocomplete="off"
+            required
+          />
+          <button type="submit">Agregar</button>
+        </form>
+
+        <input type="text" id="search-input" placeholder="Buscar tarea..." />
+
+        <ul id="todo-list"></ul>
+
+        <!-- Paginacion -->
+        <div id="pagination" class="pagination"></div>
+      </main>
+      <footer>
+        <p>&copy; 2025 Mi Aplicación</p>
+      </footer>
+    </div>
+
+    <!-- Modal de confirmación -->
+    <div id="modal-overlay" class="modal-overlay">
+      <div class="modal">
+        <h3 id="modal-title">¿Eliminar tarea?</h3>
+        <p id="modal-text">Esta acción no se puede deshacer.</p>
+        <div class="modal-actions">
+          <button id="cancel-btn">Cancelar</button>
+          <button id="confirm-btn">Confirmar</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
